@@ -1,0 +1,10 @@
+
+NovaStock Product Features
+
+NovaStock is TechNova's core product. Key features include:
+- Real-time inventory tracking across multiple warehouse locations
+- AI-driven demand forecasting with 94% accuracy
+- Automated purchase order generation when stock falls below threshold
+- Integration with Shopify, WooCommerce, and SAP
+- Mobile app available on iOS and Android
+- Pricing starts at $299/month for small businesses
